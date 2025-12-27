@@ -80,6 +80,7 @@ export const FabricNav = () => {
       { name: 'Page editor', url: '/pageeditor', key: 'pageeditorKey', disabled: false },
       { name: 'Modern properties', url: '/modernproperties', key: 'modernpropertiesKey', disabled: false },
       { name: 'App catalog', url: '/appcatalog', key: 'appcatalogKey', disabled: false },
+      { name: 'VS Code Bridge', url: '/bridge', key: 'bridgeKey', disabled: false },
     ],
     [expandedGroups]
   );
