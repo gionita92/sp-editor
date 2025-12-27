@@ -4,6 +4,7 @@ import "./index.css";
 
 import App from "./App";
 import App2 from "./App2";
+import { BridgeClient } from "./BridgeClient";
 
 import reportWebVitals from "./reportWebVitals";
 import {
@@ -108,7 +109,13 @@ const root = ReactDOM.createRoot(
   document.getElementById("root") as HTMLElement
 );
 
-if (
+if (window.location.hash.includes("/bridge")) {
+    root.render(
+        <React.StrictMode>
+            <BridgeClient />
+        </React.StrictMode>
+    );
+} else if (
   window.location.hash.includes("/popup") ||
   window.location.hash.includes("/mgtiframe")
 ) {
